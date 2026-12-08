@@ -8,6 +8,7 @@ A curated list of papers related to weak-to-strong generalization (W2S) and adja
 
 | Year | Title | Authors | Venue |
 |------|-------|---------|-------|
+| 2026 | [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://jmlr.org/papers/v27/23-0359.html) | Luyang Fang, Haoran Lu, Yongkai Chen, … | JMLR 2026 |
 | 2025 | [Alice: Proactive Learning with Teacher's Demonstrations for Weak-to-Strong Generalization](https://arxiv.org/abs/2504.07316) | Shujin Wu, Cheng Qian, Yi R. Fung, … | ArXiv |
 | 2025 | [Debate Helps Weak-to-Strong Generalization](https://arxiv.org/abs/2501.13124) | Hao Lang, Fei Huang, Yongbin Li | AAAI 2025 |
 | 2025 | [Denoising Mutual Knowledge Distillation in Bi-Directional Multiple Instance Learning](https://arxiv.org/abs/2505.12074) | Chen Shu, Boyu Fu, Yiman Li, … | ArXiv |
